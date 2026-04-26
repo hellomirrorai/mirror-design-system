@@ -1,0 +1,99 @@
+{
+  "description": "MIRROR Design System — Typography Tokens v1.0",
+
+  "fontFamily": {
+    "sans": {
+      "$value": "'Nudica', system-ui, -apple-system, sans-serif",
+      "$type": "fontFamily",
+      "$description": "Primary UI font. Nudica is the MIRROR custom brand font — 12 weights/styles available. Closest free substitute: Inter with letter-spacing: -0.02em on headings."
+    },
+    "serif": {
+      "$value": "'Instrument Serif', Georgia, 'Times New Roman', serif",
+      "$type": "fontFamily",
+      "$description": "Editorial/hero font. Used for emotional moments, large display text, mixed-font headlines. Load from Google Fonts: https://fonts.google.com/specimen/Instrument+Serif"
+    },
+    "mono": {
+      "$value": "'Consolas', 'Monaco', 'Courier New', monospace",
+      "$type": "fontFamily",
+      "$description": "Code and numeric display"
+    }
+  },
+
+  "fontSize": {
+    "xs":   { "$value": "11px", "$type": "dimension", "$description": "Labels, captions, metadata, status badges" },
+    "sm":   { "$value": "12px", "$type": "dimension", "$description": "Small body, secondary info, timestamps" },
+    "base": { "$value": "14px", "$type": "dimension", "$description": "Body default — most UI text uses this size" },
+    "md":   { "$value": "16px", "$type": "dimension", "$description": "Emphasized body, large inputs" },
+    "lg":   { "$value": "18px", "$type": "dimension", "$description": "Small headings, prominent labels" },
+    "xl":   { "$value": "20px", "$type": "dimension", "$description": "Section headings (h2)" },
+    "2xl":  { "$value": "24px", "$type": "dimension", "$description": "Subsection headings" },
+    "3xl":  { "$value": "28px", "$type": "dimension", "$description": "Page subheaders" },
+    "4xl":  { "$value": "32px", "$type": "dimension", "$description": "Page headings (h1)" },
+    "hero": { "$value": "40–56px", "$type": "dimension", "$description": "Hero/editorial display. Serif italic. Use sparingly — big moments only." }
+  },
+
+  "fontWeight": {
+    "light":    { "$value": 300, "$type": "fontWeight", "$description": "Large display text only — never body" },
+    "regular":  { "$value": 400, "$type": "fontWeight", "$description": "Body, serif headings, Instrument Serif" },
+    "medium":   { "$value": 500, "$type": "fontWeight", "$description": "Labels, buttons, emphasized body" },
+    "semibold": { "$value": 600, "$type": "fontWeight", "$description": "Sans headings, navigation, CTAs" },
+    "bold":     { "$value": 700, "$type": "fontWeight", "$description": "Rare — strong emphasis only. Avoid in body text." }
+  },
+
+  "lineHeight": {
+    "tight":   { "$value": 1.15, "$type": "number", "$description": "Headings" },
+    "normal":  { "$value": 1.5,  "$type": "number", "$description": "Body text" },
+    "relaxed": { "$value": 1.65, "$type": "number", "$description": "Long-form prose" }
+  },
+
+  "letterSpacing": {
+    "tight":   { "$value": "-0.02em", "$type": "dimension", "$description": "Sans headings — gives editorial density" },
+    "normal":  { "$value": "0.01em",  "$type": "dimension", "$description": "Body text" },
+    "wide":    { "$value": "0.06em",  "$type": "dimension", "$description": "Metadata labels in UPPERCASE" },
+    "widest":  { "$value": "0.12em",  "$type": "dimension", "$description": "11px uppercase category labels" }
+  },
+
+  "textStyles": {
+    "label": {
+      "$description": "11px, Nudica, uppercase, weight 500, letter-spacing 0.12em, color: accent or muted",
+      "fontSize": "11px",
+      "fontFamily": "Nudica",
+      "fontWeight": 500,
+      "textTransform": "uppercase",
+      "letterSpacing": "0.12em"
+    },
+    "body": {
+      "$description": "14px, Nudica regular, line-height 1.5, letter-spacing 0.01em",
+      "fontSize": "14px",
+      "fontWeight": 400,
+      "lineHeight": 1.5,
+      "letterSpacing": "0.01em"
+    },
+    "heading": {
+      "$description": "Nudica semibold, letter-spacing -0.02em, line-height 1.15",
+      "fontWeight": 600,
+      "letterSpacing": "-0.02em",
+      "lineHeight": 1.15
+    },
+    "editorialHero": {
+      "$description": "Instrument Serif, weight 400, italic optional, large size (40–56px). Used for hero moments.",
+      "fontFamily": "'Instrument Serif', Georgia, serif",
+      "fontWeight": 400,
+      "fontStyle": "italic"
+    },
+    "metric": {
+      "$description": "36px, Instrument Serif regular — for large KPI numbers on cards",
+      "fontSize": "36px",
+      "fontFamily": "'Instrument Serif', Georgia, serif",
+      "fontWeight": 400
+    }
+  },
+
+  "editorialPattern": {
+    "$description": "Signature MIRROR move: mix sans bold + serif italic in a single headline. Line 1: Nudica weight 600. Line 2: Instrument Serif weight 400 italic, slightly lighter color. Example: 'Architecture studios are' [sans] / 'drowning in disconnected tools' [serif italic]. Use on marketing pages, slide titles, hero sections. NEVER in dense UI.",
+    "example": {
+      "line1": { "font": "Nudica", "weight": 600, "style": "normal" },
+      "line2": { "font": "Instrument Serif", "weight": 400, "style": "italic", "colorRole": "textMuted" }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "description": "MIRROR Design System — Motion Tokens v1.0. MIRROR motion is purposeful and restrained — no bouncy springs, no flashy effects. Smooth, editorial, architectural.",
+
+  "duration": {
+    "fast": {
+      "$value": "110ms",
+      "$type": "duration",
+      "$description": "Button hover, focus rings, icon swaps, micro-states. Snappy, instantaneous-feeling."
+    },
+    "mid": {
+      "$value": "200ms",
+      "$type": "duration",
+      "$description": "Panel fades, color shifts, card hover transitions, dropdown reveal."
+    },
+    "slow": {
+      "$value": "460ms",
+      "$type": "duration",
+      "$description": "Page load animations, hero entrance, layout shifts, slide transitions."
+    },
+    "verySlow": {
+      "$value": "700ms",
+      "$type": "duration",
+      "$description": "Background gradient shifts, large area transitions. Use extremely sparingly."
+    }
+  },
+
+  "easing": {
+    "default": {
+      "$value": "cubic-bezier(0.25, 0, 0.1, 1)",
+      "$type": "cubicBezier",
+      "$description": "Standard easing. Use for most transitions."
+    },
+    "easeOut": {
+      "$value": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "$type": "cubicBezier",
+      "$description": "Decisive, confident ease-out. Page entrances, element reveals, hero animations."
+    },
+    "easeIn": {
+      "$value": "cubic-bezier(0.4, 0, 1, 1)",
+      "$type": "cubicBezier",
+      "$description": "Exit animations — elements leaving the screen."
+    }
+  },
+
+  "animations": {
+    "mirAnimUp": {
+      "$description": "Main page entrance animation. 460ms ease-out. From opacity:0 + translateY(16px) to identity. Use for: page loads, slide intros, hero reveals, section entrances.",
+      "keyframes": {
+        "from": { "opacity": 0, "transform": "translateY(16px)" },
+        "to":   { "opacity": 1, "transform": "translateY(0)" }
+      },
+      "duration": "460ms",
+      "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+    },
+    "mirAnimIn": {
+      "$description": "Fade-only entrance. 200ms ease. Use for: button hovers, soft state changes, dropdown reveals.",
+      "keyframes": {
+        "from": { "opacity": 0 },
+        "to":   { "opacity": 1 }
+      },
+      "duration": "200ms",
+      "easing": "cubic-bezier(0.25, 0, 0.1, 1)"
+    },
+    "staggerDelays": {
+      "$description": "For sequencing element entrances. Apply to child elements in order.",
+      "values": ["0ms", "80ms", "160ms", "240ms", "320ms", "400ms"]
+    }
+  },
+
+  "transitions": {
+    "buttonHover":    "background 110ms cubic-bezier(0.25,0,0.1,1)",
+    "cardHover":      "box-shadow 200ms cubic-bezier(0.25,0,0.1,1)",
+    "linkHover":      "opacity 110ms ease",
+    "inputFocus":     "border-color 110ms ease",
+    "panelReveal":    "opacity 200ms ease, transform 200ms cubic-bezier(0.22,1,0.36,1)",
+    "colorShift":     "color 110ms ease, background-color 110ms ease"
+  }
+}

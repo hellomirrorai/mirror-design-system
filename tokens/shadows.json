@@ -1,0 +1,53 @@
+{
+  "description": "MIRROR Design System — Shadow Tokens v1.0. CRITICAL: All shadows use warm brown undertone rgba(150,120,80,...) — NEVER pure black rgba(0,0,0,...). This is what makes MIRROR shadows feel warm and architectural instead of sterile.",
+
+  "warmUndertone": "rgba(150,120,80,...) — the secret ingredient in all MIRROR shadows",
+
+  "scale": {
+    "shadow-xs": {
+      "$value": "0 1px 2px rgba(150,120,80,0.06)",
+      "$type": "shadow",
+      "$description": "Hairline — subtle border-like depth. Use on low-elevation elements."
+    },
+    "shadow-sm": {
+      "$value": "0 1px 4px rgba(150,120,80,0.10)",
+      "$type": "shadow",
+      "$description": "Subtle definition. Inputs on focus, resting card state."
+    },
+    "shadow-md": {
+      "$value": "0 4px 28px rgba(150,120,80,0.10), 0 1px 4px rgba(150,120,80,0.06)",
+      "$type": "shadow",
+      "$description": "Warm card elevation — THE primary card shadow. Glass cards, dashboard widgets, slide cards."
+    },
+    "shadow-lg": {
+      "$value": "0 12px 40px rgba(0,0,0,0.14), 0 4px 8px rgba(0,0,0,0.06)",
+      "$type": "shadow",
+      "$description": "Modals, popovers, context menus. Slightly cooler — creates more separation from background."
+    },
+    "shadow-xl": {
+      "$value": "0 24px 60px rgba(0,0,0,0.18), 0 8px 16px rgba(0,0,0,0.08)",
+      "$type": "shadow",
+      "$description": "Sticky overlays, Brain panel, side drawers. High elevation."
+    },
+    "shadow-inner": {
+      "$value": "inset 0 1px 3px rgba(0,0,0,0.06)",
+      "$type": "shadow",
+      "$description": "Input fields, pressed button states, inset surfaces."
+    }
+  },
+
+  "glassShadow": {
+    "$value": "0 4px 28px rgba(150,120,80,0.10), 0 1px 4px rgba(150,120,80,0.06)",
+    "$type": "shadow",
+    "$description": "The canonical glass card shadow — same as shadow-md but named explicitly for glass component usage."
+  },
+
+  "rules": {
+    "cards":    "shadow-md — always warm undertone",
+    "modal":    "shadow-lg",
+    "overlay":  "shadow-xl",
+    "hover":    "transition shadow-sm → shadow-md in 200ms",
+    "focus":    "0 0 0 2px accent color, 2px offset (focus ring, not drop shadow)",
+    "darkMode": "Use rgba(0,0,0,...) for dark-mode shadows — warm undertone only needed in light mode"
+  }
+}

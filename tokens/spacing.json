@@ -1,0 +1,52 @@
+{
+  "description": "MIRROR Design System — Spacing Tokens v1.0. Base unit: 8px. All spacing snaps to this grid.",
+
+  "baseUnit": 8,
+
+  "scale": {
+    "sp-0.5": { "$value": "2px",  "$type": "dimension", "$description": "Hairline — icon-to-dot, dot indicators" },
+    "sp-1":   { "$value": "4px",  "$type": "dimension", "$description": "Icon-to-text gap, tight chips, dot spacing" },
+    "sp-2":   { "$value": "8px",  "$type": "dimension", "$description": "Tight vertical rhythm, label margins, compact padding" },
+    "sp-3":   { "$value": "12px", "$type": "dimension", "$description": "Default control padding (inline), button padding-y" },
+    "sp-4":   { "$value": "16px", "$type": "dimension", "$description": "Card padding (small), section gaps, form field spacing" },
+    "sp-5":   { "$value": "20px", "$type": "dimension", "$description": "Medium section gaps, list item padding" },
+    "sp-6":   { "$value": "24px", "$type": "dimension", "$description": "Card padding (large), generous section spacing" },
+    "sp-7":   { "$value": "28px", "$type": "dimension", "$description": "Card padding (glass cards)" },
+    "sp-8":   { "$value": "32px", "$type": "dimension", "$description": "Page top padding, major section breaks" },
+    "sp-10":  { "$value": "40px", "$type": "dimension", "$description": "Page horizontal padding" },
+    "sp-12":  { "$value": "48px", "$type": "dimension", "$description": "Major section spacing, between feature blocks" },
+    "sp-16":  { "$value": "64px", "$type": "dimension", "$description": "Hero spacing, slide padding, large section breaks" },
+    "sp-20":  { "$value": "80px", "$type": "dimension", "$description": "Slide section spacing" },
+    "sp-24":  { "$value": "96px", "$type": "dimension", "$description": "Page bottom padding (accounts for sidebar overlap)" }
+  },
+
+  "layout": {
+    "pagePadding": {
+      "$value": "32px 40px 96px",
+      "$type": "other",
+      "$description": "Standard page content padding: top 32px, sides 40px, bottom 96px"
+    },
+    "pageMaxWidth": {
+      "$value": "1300px",
+      "$type": "dimension",
+      "$description": "Maximum content width — all page content is capped at 1300px and centered"
+    },
+    "sidebarWidth": {
+      "$value": "56px",
+      "$type": "dimension",
+      "$description": "Fixed left sidebar (icon strip) — 56px wide"
+    },
+    "topbarHeight": {
+      "$value": "48px",
+      "$type": "dimension",
+      "$description": "Fixed top bar — 48px tall"
+    }
+  },
+
+  "grid": {
+    "twoColumn":   { "$value": "1fr 1fr",              "$description": "gap: 16–20px" },
+    "threeColumn": { "$value": "1fr 1fr 1fr",           "$description": "gap: 16px" },
+    "fourColumn":  { "$value": "repeat(4, 1fr)",        "$description": "gap: 12–14px" },
+    "sidebarLayout": { "$value": "240px 1fr",           "$description": "gap: 32px — for settings, detail panels" }
+  }
+}

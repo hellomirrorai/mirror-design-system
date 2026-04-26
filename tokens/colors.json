@@ -1,0 +1,198 @@
+{
+  "$schema": "https://raw.githubusercontent.com/nickmccullum/style-dictionary/main/schemas/v3/token.schema.json",
+  "description": "MIRROR Design System — Color Tokens v1.0 (April 2026). Active palette: light mode + petrol teal. Legacy amber palette preserved for dark-mode reference.",
+
+  "active": {
+    "description": "ACTIVE palette — light mode, petrol teal accent. USE THIS for all new designs.",
+
+    "background": {
+      "$value": "#e8dfd2",
+      "$type": "color",
+      "$description": "Warm sand — primary background. NEVER use pure white (#fff). This is the floor."
+    },
+    "surface1": {
+      "$value": "rgba(255,255,255,0.72)",
+      "$type": "color",
+      "$description": "Primary glass surface — cards, panels, modals"
+    },
+    "surface2": {
+      "$value": "rgba(255,255,255,0.42)",
+      "$type": "color",
+      "$description": "Secondary surface — nested cards, table rows"
+    },
+    "surface3": {
+      "$value": "rgba(255,255,255,0.22)",
+      "$type": "color",
+      "$description": "Tertiary surface — background of selected states"
+    },
+    "border": {
+      "$value": "rgba(0,0,0,0.08)",
+      "$type": "color",
+      "$description": "Default border/divider"
+    },
+
+    "text": {
+      "$value": "#1a1510",
+      "$type": "color",
+      "$description": "Primary text — warm near-black. NEVER use #000."
+    },
+    "textMuted": {
+      "$value": "#6e655a",
+      "$type": "color",
+      "$description": "Secondary text — warm taupe. Labels, captions, descriptions."
+    },
+    "textDim": {
+      "$value": "rgba(0,0,0,0.42)",
+      "$type": "color",
+      "$description": "Tertiary text — very subtle. Use sparingly."
+    },
+
+    "accent": {
+      "$value": "#2D6E78",
+      "$type": "color",
+      "$description": "Petrol teal — PRIMARY brand accent. Complementary to sand #e8dfd2 at ~212° hue. Evokes oxidized bronze, copper patina, Mediterranean sea. Use for CTAs, active states, links, highlights."
+    },
+    "accentDark": {
+      "$value": "#1F5560",
+      "$type": "color",
+      "$description": "Petrol teal hover/active state"
+    },
+    "accentLight": {
+      "$value": "#3A8A96",
+      "$type": "color",
+      "$description": "Petrol teal lighter variant"
+    },
+    "accentBg": {
+      "$value": "rgba(45,110,120,0.10)",
+      "$type": "color",
+      "$description": "Teal tinted surface — selected rows, accent cards background"
+    },
+    "accentBorder": {
+      "$value": "rgba(45,110,120,0.25)",
+      "$type": "color",
+      "$description": "Teal border for accent-variant cards/badges"
+    },
+
+    "purple": {
+      "$value": "#7B5FCC",
+      "$type": "color",
+      "$description": "Soft plum — SECONDARY brand accent. Use for AI features, premium badges, secondary highlights."
+    },
+    "purpleDark": {
+      "$value": "#5A40AA",
+      "$type": "color",
+      "$description": "Plum hover/active"
+    },
+    "purpleBg": {
+      "$value": "rgba(123,95,204,0.09)",
+      "$type": "color",
+      "$description": "Plum tinted surface"
+    },
+    "purpleBorder": {
+      "$value": "rgba(123,95,204,0.25)",
+      "$type": "color",
+      "$description": "Plum border for secondary accent cards"
+    },
+
+    "success": {
+      "$value": "#2e7a50",
+      "$type": "color",
+      "$description": "Forest green"
+    },
+    "successBg": {
+      "$value": "rgba(46,122,80,0.10)",
+      "$type": "color"
+    },
+    "warning": {
+      "$value": "#8a6210",
+      "$type": "color",
+      "$description": "Bronze — NOT amber/orange"
+    },
+    "warningBg": {
+      "$value": "rgba(138,98,16,0.10)",
+      "$type": "color"
+    },
+    "error": {
+      "$value": "#b02e2e",
+      "$type": "color",
+      "$description": "Wine red"
+    },
+    "errorBg": {
+      "$value": "rgba(176,46,46,0.09)",
+      "$type": "color"
+    },
+    "info": {
+      "$value": "#3a7ec9",
+      "$type": "color",
+      "$description": "Denim blue — use only for informational states, not as accent"
+    },
+    "infoBg": {
+      "$value": "rgba(58,126,201,0.09)",
+      "$type": "color"
+    },
+
+    "glass": {
+      "$value": "rgba(255,255,255,0.72)",
+      "$type": "color",
+      "$description": "Glass card surface"
+    },
+    "glassBorder": {
+      "$value": "rgba(255,255,255,0.90)",
+      "$type": "color",
+      "$description": "Glass card border — bright edge that catches light"
+    },
+    "glassShadow": {
+      "$value": "0 4px 28px rgba(150,120,80,0.10), 0 1px 4px rgba(150,120,80,0.06)",
+      "$type": "shadow",
+      "$description": "Warm-tinted shadow for glass cards. Note the rgba(150,120,80,...) undertone — this is the MIRROR signature warm shadow."
+    },
+
+    "backgroundGradient": {
+      "$value": "radial-gradient(ellipse 1400px 900px at 10% 14%, rgba(45,110,120,0.10) 0%, transparent 52%), radial-gradient(ellipse 1000px 800px at 90% 80%, rgba(123,95,204,0.10) 0%, transparent 52%), #e8dfd2",
+      "$type": "other",
+      "$description": "Signature MIRROR background — NEVER use flat #e8dfd2 without this gradient. Teal light source from upper-left, purple from lower-right. Applied to document.body globally."
+    }
+  },
+
+  "legacy": {
+    "description": "LEGACY dark-mode amber palette. Use ONLY for dark mode or as historical reference. Active palette above replaces amber as the primary accent.",
+
+    "dark": {
+      "background": {
+        "$value": "#0f0d0b",
+        "$type": "color",
+        "$description": "Warm charcoal — almost black with brown undertone. NEVER use pure black #000."
+      },
+      "surface1": { "$value": "rgba(255,255,255,0.05)", "$type": "color" },
+      "surface2": { "$value": "rgba(255,255,255,0.03)", "$type": "color" },
+      "surface3": { "$value": "rgba(255,255,255,0.02)", "$type": "color" },
+      "border": { "$value": "rgba(255,255,255,0.08)", "$type": "color" },
+      "text": { "$value": "#f4ede0", "$type": "color", "$description": "Warm off-white" },
+      "textMuted": { "$value": "#8a8070", "$type": "color" },
+      "textDim": { "$value": "rgba(255,255,255,0.32)", "$type": "color" },
+
+      "accent": {
+        "$value": "#E8A864",
+        "$type": "color",
+        "$description": "Amber gold — dark mode only brand accent. DO NOT use in light mode."
+      },
+      "accentDark": { "$value": "#c98040", "$type": "color" },
+      "accentBg": { "$value": "rgba(232,168,100,0.10)", "$type": "color" },
+
+      "purple": { "$value": "#B88FFF", "$type": "color", "$description": "Soft lavender — dark mode secondary" },
+      "purpleBg": { "$value": "rgba(184,143,255,0.06)", "$type": "color" },
+
+      "glass": { "$value": "rgba(255,255,255,0.05)", "$type": "color" },
+      "glassBorder": { "$value": "rgba(255,255,255,0.10)", "$type": "color" },
+      "glassShadow": {
+        "$value": "0 4px 28px rgba(0,0,0,0.25), 0 1px 4px rgba(0,0,0,0.18)",
+        "$type": "shadow"
+      },
+
+      "backgroundGradient": {
+        "$value": "radial-gradient(ellipse 1200px 800px at 14% 16%, rgba(232,168,100,0.08) 0%, transparent 55%), radial-gradient(ellipse 1000px 800px at 86% 84%, rgba(184,143,255,0.06) 0%, transparent 55%), #0f0d0b",
+        "$type": "other"
+      }
+    }
+  }
+}
